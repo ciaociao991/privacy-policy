@@ -1,0 +1,121 @@
+# Informativa sulla Privacy — FamilyHub
+
+**Ultimo aggiornamento:** 2 dicembre 2026
+
+FamilyHub ("l'App") è un'applicazione per la gestione della vita familiare.
+Questa informativa descrive quali dati personali raccogliamo, come li usiamo
+e quali diritti hai. Usando l'App accetti i trattamenti descritti.
+
+## 1. Titolare del trattamento
+
+Titolare del trattamento dei dati è **Vincenzo Anfuso**,
+con sede in **Genova (Italia)**, contattabile all'indirizzo email
+**vastudio@outlook.it**.
+
+## 2. Dati che raccogliamo
+
+### 2.1 Account e identificativi
+- **Email e credenziali**: per registrarti usiamo Supabase Auth
+  (email/password).
+- **Nome del profilo membro** e foto profilo che scegli tu.
+
+### 2.2 Posizione (precisa, anche in background)
+- Raccogliamo la **posizione GPS del dispositivo** per mostrare la
+  posizione dei membri sul radar famiglia.
+- L'aggiornamento avviene **anche quando l'app è chiusa o non in uso**,
+  circa ogni minuto, tramite un servizio di localizzazione in background.
+- La posizione è visibile **solo ai membri della tua famiglia** ed è
+  conservata nello storico limitato alla cronologia di sincronizzazione.
+- Puoi disattivare il monitoraggio in qualsiasi momento revocando il
+  permesso "Posizione sempre" nelle impostazioni del telefono o
+  interrompendo l'app.
+
+### 2.3 Dati del dispositivo
+- Livello batteria, stato di connessione, identificativo dispositivo
+  (Android ID / UUID generato dall'app), nome e modello del telefono.
+
+### 2.4 Contenuti familiari inseriti da te
+- Eventi del calendario, spese, scadenze, luoghi/geofence, documenti
+  (file, foto, PDF) e cartelle che carichi o crei.
+- Questi contenuti sono **condivisi con i membri della tua famiglia**
+  e possono includere dati personali (es. documenti sanitari,
+  anagrafiche).
+
+### 2.5 Dati tecnici
+- Log di sincronizzazione e di errore, necessari al funzionamento.
+
+## 3. Finalità del trattamento
+
+I dati sono trattati per:
+- fornire le funzioni dell'app (mappa famiglia, sincronizzazione,
+  promemoria, gestione documenti);
+- garantire la sicurezza e prevenire abusi;
+- adempiere a obblighi di legge.
+
+**Non vendiamo i tuoi dati** e non li usiamo per pubblicità.
+
+## 4. Base giuridica
+
+- **Esecuzione del contratto**: erogazione del servizio familiare.
+- **Consenso**: per la posizione in background, richiesta tramite
+  disclosure in-app prima del permesso di sistema.
+- **Interesse legittimo**: sicurezza, diagnostica, prevenzione frodi.
+
+## 5. Condivisione con terze parti
+
+I dati sono conservati su server **Supabase** (database e storage) e
+trasmessi a:
+
+| Fornitore | Dati | Finalità |
+|---|---|---|
+| Supabase | Tutti i dati sincronizzati | Backend, database, storage file |
+| Mapbox | Posizione (coordinate) | Rendering della mappa |
+
+Questi fornitori agiscono come **responsabili del trattamento** o
+autorizzati per conto nostro, nel rispetto del GDPR.
+
+## 6. Conservazione
+
+- I dati restano finché il tuo account è attivo.
+- Alla **cancellazione dell'account** (disponibile in App →
+  Impostazioni → Elimina account) vengono rimossi i dati personali:
+  cronologia posizioni, notifiche, profili dispositivo e profilo membro.
+- Se una famiglia resta senza membri, **tutti i suoi dati vengono
+  eliminati**.
+- Nei backup di Supabase i dati possono persistere fino alla
+  rotazione ordinaria dei backup.
+
+## 7. I tuoi diritti
+
+Hai diritto di:
+- **accesso** ai tuoi dati;
+- **rettifica** dei dati errati;
+- **cancellazione** dell'account e dei dati personali (in-app);
+- **limitazione** e **opposizione** al trattamento;
+- **portabilità** dei dati;
+- **revoca del consenso** in qualsiasi momento (es. permesso posizione).
+
+Per esercitare i diritti o per domande privacy scrivi a
+**vastudio@outlook.it**. Puoi anche proporre reclamo al
+[Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
+
+## 8. Sicurezza
+
+- Crittografia in transito (HTTPS/TLS) verso Supabase.
+- Accesso ai dati regolato da Row Level Security: ogni famiglia vede
+  solo i propri dati.
+- Le chiavi pubbliche dell'app (Supabase anon key, Mapbox public
+  token) sono progettate per essere incorporate nel client; la
+  sicurezza è affidata alle policy server-side.
+
+## 9. Minori
+
+L'app è pensata per famiglie e può essere usata da minori **sotto la
+supervisione di un genitore o tutore**, che gestisce l'account e
+acconsente al trattamento dei dati del minore.
+
+## 10. Modifiche
+
+Eventuali modifiche a questa informativa saranno pubblicate su questa
+stessa pagina con aggiornamento della data in alto. Per modifiche
+sostanziali ti avviseremo in-app.
