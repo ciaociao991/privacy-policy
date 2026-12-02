@@ -1,121 +1,337 @@
-# Informativa sulla Privacy — FamilyHub
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-**Ultimo aggiornamento:** 2 dicembre 2026
+<title>Privacy Policy - FamilyHub</title>
 
-FamilyHub ("l'App") è un'applicazione per la gestione della vita familiare.
-Questa informativa descrive quali dati personali raccogliamo, come li usiamo
-e quali diritti hai. Usando l'App accetti i trattamenti descritti.
+<style>
+:root{
+    --primary:#2563eb;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --text:#1f2937;
+    --muted:#6b7280;
+    --border:#e5e7eb;
+}
 
-## 1. Titolare del trattamento
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
-Titolare del trattamento dei dati è **Vincenzo Anfuso**,
-con sede in **Genova (Italia)**, contattabile all'indirizzo email
-**vastudio@outlook.it**.
+body{
+    font-family: Inter, Segoe UI, Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+}
 
-## 2. Dati che raccogliamo
+.hero{
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
 
-### 2.1 Account e identificativi
-- **Email e credenziali**: per registrarti usiamo Supabase Auth
-  (email/password).
-- **Nome del profilo membro** e foto profilo che scegli tu.
+.hero h1{
+    font-size:2.4rem;
+    margin-bottom:10px;
+}
 
-### 2.2 Posizione (precisa, anche in background)
-- Raccogliamo la **posizione GPS del dispositivo** per mostrare la
-  posizione dei membri sul radar famiglia.
-- L'aggiornamento avviene **anche quando l'app è chiusa o non in uso**,
-  circa ogni minuto, tramite un servizio di localizzazione in background.
-- La posizione è visibile **solo ai membri della tua famiglia** ed è
-  conservata nello storico limitato alla cronologia di sincronizzazione.
-- Puoi disattivare il monitoraggio in qualsiasi momento revocando il
-  permesso "Posizione sempre" nelle impostazioni del telefono o
-  interrompendo l'app.
+.hero p{
+    opacity:.9;
+}
 
-### 2.3 Dati del dispositivo
-- Livello batteria, stato di connessione, identificativo dispositivo
-  (Android ID / UUID generato dall'app), nome e modello del telefono.
+.container{
+    max-width:900px;
+    margin:-30px auto 40px;
+    padding:0 20px;
+}
 
-### 2.4 Contenuti familiari inseriti da te
-- Eventi del calendario, spese, scadenze, luoghi/geofence, documenti
-  (file, foto, PDF) e cartelle che carichi o crei.
-- Questi contenuti sono **condivisi con i membri della tua famiglia**
-  e possono includere dati personali (es. documenti sanitari,
-  anagrafiche).
+.card{
+    background:var(--card);
+    border-radius:18px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
 
-### 2.5 Dati tecnici
-- Log di sincronizzazione e di errore, necessari al funzionamento.
+.section{
+    margin-bottom:40px;
+}
 
-## 3. Finalità del trattamento
+.section h2{
+    color:var(--primary);
+    margin-bottom:12px;
+    border-bottom:1px solid var(--border);
+    padding-bottom:8px;
+}
 
-I dati sono trattati per:
-- fornire le funzioni dell'app (mappa famiglia, sincronizzazione,
-  promemoria, gestione documenti);
-- garantire la sicurezza e prevenire abusi;
-- adempiere a obblighi di legge.
+ul{
+    padding-left:25px;
+}
 
-**Non vendiamo i tuoi dati** e non li usiamo per pubblicità.
+li{
+    margin-bottom:8px;
+}
 
-## 4. Base giuridica
+.contact-box{
+    background:#eff6ff;
+    border:1px solid #bfdbfe;
+    border-radius:12px;
+    padding:20px;
+    margin-top:15px;
+}
 
-- **Esecuzione del contratto**: erogazione del servizio familiare.
-- **Consenso**: per la posizione in background, richiesta tramite
-  disclosure in-app prima del permesso di sistema.
-- **Interesse legittimo**: sicurezza, diagnostica, prevenzione frodi.
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
 
-## 5. Condivisione con terze parti
+table th,
+table td{
+    border:1px solid var(--border);
+    padding:12px;
+    text-align:left;
+}
 
-I dati sono conservati su server **Supabase** (database e storage) e
-trasmessi a:
+table th{
+    background:#f3f4f6;
+}
 
-| Fornitore | Dati | Finalità |
-|---|---|---|
-| Supabase | Tutti i dati sincronizzati | Backend, database, storage file |
-| Mapbox | Posizione (coordinate) | Rendering della mappa |
+.footer{
+    text-align:center;
+    color:var(--muted);
+    font-size:.9rem;
+    padding:30px;
+}
 
-Questi fornitori agiscono come **responsabili del trattamento** o
-autorizzati per conto nostro, nel rispetto del GDPR.
+a{
+    color:var(--primary);
+}
 
-## 6. Conservazione
+@media(max-width:768px){
 
-- I dati restano finché il tuo account è attivo.
-- Alla **cancellazione dell'account** (disponibile in App →
-  Impostazioni → Elimina account) vengono rimossi i dati personali:
-  cronologia posizioni, notifiche, profili dispositivo e profilo membro.
-- Se una famiglia resta senza membri, **tutti i suoi dati vengono
-  eliminati**.
-- Nei backup di Supabase i dati possono persistere fino alla
-  rotazione ordinaria dei backup.
+    .hero h1{
+        font-size:1.8rem;
+    }
 
-## 7. I tuoi diritti
+    .card{
+        padding:25px;
+    }
 
-Hai diritto di:
-- **accesso** ai tuoi dati;
-- **rettifica** dei dati errati;
-- **cancellazione** dell'account e dei dati personali (in-app);
-- **limitazione** e **opposizione** al trattamento;
-- **portabilità** dei dati;
-- **revoca del consenso** in qualsiasi momento (es. permesso posizione).
+}
+</style>
+</head>
+<body>
 
-Per esercitare i diritti o per domande privacy scrivi a
-**vastudio@outlook.it**. Puoi anche proporre reclamo al
-[Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
+<header class="hero">
+    <h1>Privacy Policy - FamilyHub</h1>
+    <p>Ultimo aggiornamento: 2 dicembre 2026</p>
+</header>
 
-## 8. Sicurezza
+<div class="container">
 
-- Crittografia in transito (HTTPS/TLS) verso Supabase.
-- Accesso ai dati regolato da Row Level Security: ogni famiglia vede
-  solo i propri dati.
-- Le chiavi pubbliche dell'app (Supabase anon key, Mapbox public
-  token) sono progettate per essere incorporate nel client; la
-  sicurezza è affidata alle policy server-side.
+<div class="card">
 
-## 9. Minori
+<section class="section">
+    <h2>1. Titolare del trattamento</h2>
 
-L'app è pensata per famiglie e può essere usata da minori **sotto la
-supervisione di un genitore o tutore**, che gestisce l'account e
-acconsente al trattamento dei dati del minore.
+    <p>
+        Il titolare del trattamento dei dati personali è:
+    </p>
 
-## 10. Modifiche
+    <div class="contact-box">
+        <strong>Vincenzo Anfuso</strong><br>
+        Genova (Italia)<br>
+        Email: vastudio@outlook.it
+    </div>
+</section>
 
-Eventuali modifiche a questa informativa saranno pubblicate su questa
-stessa pagina con aggiornamento della data in alto. Per modifiche
-sostanziali ti avviseremo in-app.
+<section class="section">
+    <h2>2. Chi siamo</h2>
+
+    <p>
+        FamilyHub è un'applicazione dedicata alla gestione e
+        all'organizzazione della vita familiare.
+        L'app consente ai membri di una famiglia di condividere
+        informazioni, posizione, eventi, documenti e promemoria in un
+        ambiente riservato.
+    </p>
+</section>
+
+<section class="section">
+    <h2>3. Dati raccolti</h2>
+
+    <h3>Account e identificazione</h3>
+
+    <ul>
+        <li>Email e credenziali di accesso.</li>
+        <li>Nome del profilo.</li>
+        <li>Foto profilo opzionale.</li>
+    </ul>
+
+    <br>
+
+    <h3>Posizione GPS</h3>
+
+    <ul>
+        <li>Posizione del dispositivo.</li>
+        <li>Aggiornamento della posizione anche in background, previa autorizzazione dell'utente.</li>
+        <li>Cronologia limitata agli scopi di sincronizzazione e condivisione familiare.</li>
+    </ul>
+
+    <br>
+
+    <h3>Dati del dispositivo</h3>
+
+    <ul>
+        <li>Livello batteria.</li>
+        <li>Stato della connessione.</li>
+        <li>Identificativo del dispositivo.</li>
+        <li>Nome e modello del dispositivo.</li>
+    </ul>
+
+    <br>
+
+    <h3>Contenuti caricati dall'utente</h3>
+
+    <ul>
+        <li>Eventi e appuntamenti.</li>
+        <li>Spese e scadenze.</li>
+        <li>Documenti.</li>
+        <li>Fotografie.</li>
+        <li>Cartelle condivise.</li>
+        <li>Informazioni relative ai membri della famiglia.</li>
+    </ul>
+
+    <br>
+
+    <h3>Dati tecnici</h3>
+
+    <ul>
+        <li>Log di utilizzo.</li>
+        <li>Log diagnostici.</li>
+        <li>Informazioni sugli errori applicativi.</li>
+    </ul>
+</section>
+
+<section class="section">
+    <h2>4. Finalità del trattamento</h2>
+
+    <ul>
+        <li>Gestione dell'account utente.</li>
+        <li>Condivisione familiare delle informazioni.</li>
+        <li>Visualizzazione della posizione sulla mappa.</li>
+        <li>Sincronizzazione dei dati.</li>
+        <li>Invio di notifiche e promemoria.</li>
+        <li>Miglioramento della sicurezza del servizio.</li>
+        <li>Adempimenti di legge.</li>
+    </ul>
+</section>
+
+<section class="section">
+    <h2>5. Base giuridica</h2>
+
+    <ul>
+        <li>Esecuzione del contratto e fornitura del servizio richiesto.</li>
+        <li>Consenso dell'utente per i dati di localizzazione.</li>
+        <li>Legittimo interesse alla sicurezza e alla prevenzione degli abusi.</li>
+    </ul>
+</section>
+
+<section class="section">
+    <h2>6. Conservazione dei dati</h2>
+
+    <p>
+        I dati vengono conservati per tutta la durata dell'account.
+        Quando l'utente richiede la cancellazione dell'account,
+        i dati vengono eliminati salvo obblighi di legge o
+        backup tecnici temporanei necessari alla sicurezza del sistema.
+    </p>
+</section>
+
+<section class="section">
+    <h2>7. Condivisione con terze parti</h2>
+
+    <table>
+        <tr>
+            <th>Fornitore</th>
+            <th>Finalità</th>
+        </tr>
+        <tr>
+            <td>Supabase</td>
+            <td>Autenticazione, database e archiviazione dati</td>
+        </tr>
+        <tr>
+            <td>Mapbox</td>
+            <td>Servizi cartografici e visualizzazione mappe</td>
+        </tr>
+    </table>
+
+    <p style="margin-top:15px;">
+        I fornitori operano come responsabili del trattamento o
+        sub-responsabili nel rispetto delle normative applicabili.
+    </p>
+</section>
+
+<section class="section">
+    <h2>8. Diritti dell'utente</h2>
+
+    <p>L'utente può esercitare in qualsiasi momento il diritto di:</p>
+
+    <ul>
+        <li>Accesso ai propri dati.</li>
+        <li>Rettifica dei dati inesatti.</li>
+        <li>Cancellazione dei dati personali.</li>
+        <li>Limitazione del trattamento.</li>
+        <li>Portabilità dei dati.</li>
+        <li>Opposizione al trattamento.</li>
+        <li>Revoca del consenso precedentemente fornito.</li>
+    </ul>
+</section>
+
+<section class="section">
+    <h2>9. Sicurezza</h2>
+
+    <p>
+        FamilyHub utilizza connessioni cifrate HTTPS/TLS e adotta
+        misure tecniche e organizzative volte a proteggere i dati
+        da accessi non autorizzati, perdita o divulgazione.
+    </p>
+</section>
+
+<section class="section">
+    <h2>10. Minori</h2>
+
+    <p>
+        L'applicazione è destinata all'uso familiare.
+        Eventuali dati relativi a minori sono trattati sotto la
+        responsabilità di un genitore o tutore che autorizza
+        l'utilizzo del servizio.
+    </p>
+</section>
+
+<section class="section">
+    <h2>11. Modifiche alla presente informativa</h2>
+
+    <p>
+        La presente informativa può essere aggiornata periodicamente.
+        Le modifiche saranno pubblicate su questa pagina con indicazione
+        della data di ultimo aggiornamento.
+    </p>
+</section>
+
+</div>
+
+</div>
+
+<footer class="footer">
+    © 2026 FamilyHub - Tutti i diritti riservati
+</footer>
+
+</body>
+</html>
